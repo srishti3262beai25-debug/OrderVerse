@@ -1,5 +1,8 @@
 @echo off
-javac -cp "lib/*" -d bin src\\com\\restaurant\\*.java
+if not exist bin mkdir bin
+dir /s /B src\*.java > sources.txt
+javac -cp "lib/*" -d bin @sources.txt
+del sources.txt
 if errorlevel 1 (
     pause
     exit /b

@@ -1,2 +1,10 @@
+<<<<<<< HEAD
 bin/
 *.class
+=======
+# Keep local database credentials and runtime outputs out of GitHub
+config/db.properties
+logs/
+reports/
+sources.txt
+>>>>>>> srishti
