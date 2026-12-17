@@ -14,12 +14,12 @@ public class CustomerValidator {
     }
 
     public boolean isValidPhone(String phone) {
-        if (phone == null || !phone.trim().matches("\\d{10}")) {
-            System.out.println("[Error] Please enter a valid 10-digit phone number.");
-            return false;
-        }
-        return true;
+    if (phone == null || !phone.trim().matches("\\+91[6-9]\\d{9}")) {
+        System.out.println("[Error] Please enter a valid phone number starting with +91.");
+        return false;
     }
+    return true;
+}
 
     public boolean isValidEmail(String email) {
         if (email == null) {
