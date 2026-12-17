@@ -1,14 +1,10 @@
 package com.restaurant;
 
-/**
- * Holds constant restaurant identity and contact information.
- */
 public class RestaurantInfo {
     public static final String APP_NAME = "OrderVerse - Restaurant Ordering System";
     private String restaurantName;
     private String address;
     private String contactNumber;
-21
     public RestaurantInfo(String restaurantName, String address, String contactNumber) {
         this.restaurantName = restaurantName;
         this.address = address;

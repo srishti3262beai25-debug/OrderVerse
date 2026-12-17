@@ -8,9 +8,6 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-/**
- * Handles customer registration, duplicate phone checks, and login by phone number.
- */
 public class CustomerRegistration {
     private CustomerValidator validator = new CustomerValidator();
 
@@ -25,7 +22,6 @@ public class CustomerRegistration {
             System.out.println("[Tip] Please use 'Login with Registered Phone' instead.");
             return null;
         }
-
         String sql = "INSERT INTO customers (name, phone, email) VALUES (?, ?, ?)";
         try (Connection conn = DatabaseConnection.getConnection();
              PreparedStatement stmt = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
@@ -45,7 +41,6 @@ public class CustomerRegistration {
         }
         return null;
     }
-
     public Customer findCustomerByPhone(String phone) {
         if (phone == null || phone.trim().isEmpty()) {
             return null;
